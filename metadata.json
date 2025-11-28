@@ -1,0 +1,4 @@
+{
+  "name": "Serial Buffer Bloat Visualizer",
+  "description": "An interactive simulation demonstrating the timing mismatch between application send rates and USB-to-Serial driver latency timers."
+}
